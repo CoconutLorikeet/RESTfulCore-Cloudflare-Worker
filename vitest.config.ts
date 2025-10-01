@@ -7,6 +7,9 @@ export default defineWorkersConfig({
       enabled: true,
     },
     */
+    coverage: {
+      provider: "istanbul", // or 'v8'
+    },
     globals: true,
     poolOptions: {
       workers: {
